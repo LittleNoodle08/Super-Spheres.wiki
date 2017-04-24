@@ -1,0 +1,1 @@
+Super Sphere is a character in type game that you can customize. More coming soon.
